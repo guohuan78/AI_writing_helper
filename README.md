@@ -4,6 +4,8 @@
 
 面向公众号作者的推文创作工具：从选题到成稿的一条生产线，在网页里完成选题、标题、大纲、逐段成稿和摘要，导出带 YAML front matter 的 Markdown，可直接交给 [wechat-publisher](https://github.com/guohuan78/wechat-publisher) 自动排版、存草稿、审批、发表。
 
+![软件截图](images_doc/软件截图.png)
+
 ## 两种工作模式
 
 页面顶部可切换：
